@@ -72,8 +72,8 @@ Always required on the target schema:
 ## Quick start
 
 ```bash
-git clone https://github.com/<owner>/spcs-boilerplate.git
-cd spcs-boilerplate
+git clone https://github.com/jordandhill/SnowparkContainerServices_UDF.git
+cd SnowparkContainerServices_UDF
 cp config.env.example config.env
 ```
 

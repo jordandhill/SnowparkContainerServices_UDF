@@ -1,0 +1,15 @@
+spec:
+  containers:
+    - name: app
+      image: /__SF_DATABASE__/__SF_SCHEMA__/__IMAGE_REPO__/__IMAGE_NAME__:__IMAGE_TAG__
+      resources:
+        requests:
+          cpu: "__CONTAINER_CPU_REQUEST__"
+          memory: "__CONTAINER_MEMORY_REQUEST__"
+        limits:
+          cpu: "__CONTAINER_CPU_LIMIT__"
+          memory: "__CONTAINER_MEMORY_LIMIT__"
+  endpoints:
+    - name: __ENDPOINT_NAME__
+      port: 8080
+      public: false

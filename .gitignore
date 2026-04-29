@@ -1,0 +1,24 @@
+# Local config — contains account/database names; copy from config.env.example
+config.env
+
+# Rendered artifacts produced by deploy.sh
+/tmp/spcs_*.sql
+/tmp/spec_*.yaml
+spec.rendered.yaml
+*.rendered.sql
+
+# Backup files from the podman credsStore patch
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS cruft
+.DS_Store
+.idea/
+.vscode/
+*.swp
